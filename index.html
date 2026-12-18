@@ -36,7 +36,7 @@ a{color:var(--blue);text-underline-offset:.2em;text-decoration-thickness:1px}
 header a,.btn,.bar a{color:inherit;text-decoration:none}
 a:hover{color:#164c9d}.btn{display:inline-flex;justify-content:center;gap:16px;font-weight:500;line-height:1.2;background:var(--blue);color:white;border-radius:60px;padding:1em 1.45em;transition:.2s}
 .btn:hover{background:#154caa;color:white;transform:translateY(-2px)}
-.btn:after{content:'↗';font:1.3em/.8 Arial}
+.link-arrow{display:inline-block;width:.9em;height:.9em;vertical-align:-.09em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.btn .link-arrow{flex:none}
 header .btn{background:white;border:1px solid #b9c7d9;color:var(--ink);padding:.8em 1.2em}
 section,footer{padding:clamp(62px,7vw,108px) 0}
 section:nth-child(even){background:var(--tint)}
@@ -100,7 +100,6 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}}
 footer .bar{margin-top:1rem}
 #contact .actions{gap:12px}
 #contact .actions .btn{margin-top:0;font-size:18px;padding:0 25px;min-height:60px;gap:10px;background:#0078df;color:white;border:1.5px solid transparent;white-space:nowrap}
-#contact .actions .btn:after{content:none}
 #contact .actions .secondary{background:white;color:var(--ink)}
 #contact .actions .btn:hover{background:white;color:#0074cc;border-color:#0094ff;box-shadow:0 9px 25px #0094ff44;transform:translateY(-3px)}
 #contact .actions .secondary:hover{background:#0094ff;color:white}
@@ -134,14 +133,14 @@ body:has(#review[open]){overflow:hidden}
 <header class="wrap">
 <a class="brand" href="https://chureya.ru/"><img src="https://chureya.ru/star.svg" alt="" width="42" height="44"> Андрей Чумаков</a>
 <nav><a href="#mentor">Обо мне</a><a href="#plan">Подготовка</a><a href="#reviews">Отзывы</a><a href="#dates">Сроки</a><a href="#faq">Частые вопросы</a></nav>
-<a class="btn" href="https://t.me/chureya">Написать</a>
+<a class="btn" href="https://t.me/chureya">Написать<svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 </header>
 <main>
 <section class="hero wrap">
 <div><div class="eyebrow">Личное наставничество<sup><a href="#note" aria-label="О проекте">1</a></sup> · 2027</div>
 <h1>Подготовка к&nbsp;конкурсу <u>грантов<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14Q118 -3 296 7Q239 6 172 15" fill="none" stroke="#4492ff" stroke-width="4" stroke-linecap="round"/></svg></u> «Сколково» и&nbsp;МФТИ</h1>
 <p>Помогу выбрать, о&nbsp;чём рассказать в&nbsp;заявке, подготовиться к&nbsp;очному отбору и&nbsp;уверенно ответить на&nbsp;вопросы интервью.</p>
-<a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20обсудить%20подготовку%20к%20конкурсу%20грантов%202027.">Обсудить подготовку в Telegram</a>
+<a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20обсудить%20подготовку%20к%20конкурсу%20грантов%202027.">Обсудить подготовку в Telegram<svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 </div>
 <figure><img src="https://chureya.ru/andrey-chumakov-skolkovo.jpg" width="1280" height="1280" fetchpriority="high" alt="Андрей Чумаков выступает в Московской школе управления «Сколково»"><figcaption>Андрей Чумаков <span>МШУ «Сколково»</span></figcaption></figure>
 </section>
@@ -149,7 +148,7 @@ body:has(#review[open]){overflow:hidden}
 <div class="split"><h2>Привет, я&nbsp;Андрей</h2><div>
 <p>Я учился на совместной программе «Сколково» и&nbsp;Физтеха. До этого трижды стал призёром финала ВсОШ по астрономии. Из своего опыта знаю, как много времени в&nbsp;11-м классе уходит на олимпиады и&nbsp;экзамены.</p>
 <p>Сейчас я работаю продакт-менеджером в&nbsp;Т-Банке и помогаю ребятам разобраться, подходит ли им эта программа и как показать на отборе, что они уже умеют.</p>
-<p><a href="https://chureya.ru/#about">Больше обо мне ↗</a></p></div></div>
+<p><a href="https://chureya.ru/#about">Больше обо мне <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p></div></div>
 <div class="stats"><div><strong>8</strong>моих учеников поступили и&nbsp;получили грант на&nbsp;100% стоимости обучения</div><div><strong>3 года</strong>помогаю готовиться к&nbsp;поступлению на&nbsp;совместную программу</div><div><strong>2024</strong>стал первым лауреатом стипендии Германа Грефа на&nbsp;программе «Сколково» и&nbsp;МФТИ</div></div>
 </div></section>
 <section id="selection"><div class="wrap split">
@@ -157,7 +156,7 @@ body:has(#review[open]){overflow:hidden}
 <div>
 <p>Зачем нужен отдельный конкурс, если для поступления уже есть ЕГЭ? Экзамены показывают, что ты знаешь. А&nbsp;на конкурсе хотят увидеть, как ты используешь эти знания, когда готового ответа нет: как разбираешься в&nbsp;незнакомой задаче, работаешь в&nbsp;команде и&nbsp;объясняешь свой выбор.</p>
 <p>Резюме помогает комиссии понять, чем ты уже занимался. Опыт важен, но на&nbsp;самом конкурсе видно, как ты действуешь сейчас. Важна и&nbsp;твоя мотивация: насколько ты сам понимаешь, зачем тебе именно эта программа и&nbsp;чему хочешь на&nbsp;ней научиться.</p>
-<p><a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">Критерии отбора на сайте «Сколково» ↗</a></p>
+<p><a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">Критерии отбора на сайте «Сколково» <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p>
 </div></div></section>
 <section id="plan"><div class="wrap">
 <h2>Что тебя ждёт на&nbsp;наставничестве?</h2>
@@ -175,7 +174,7 @@ body:has(#review[open]){overflow:hidden}
 <h3 style="margin-top:1.5em">Между встречами</h3>
 <p>Ты работаешь над заданиями, я отвечаю на вопросы в чате и даю обратную связь. Раз в неделю сверяемся с планом и решаем, что делать дальше.</p>
 <p>Напиши, сколько времени осталось до отбора и что уже готово. Подберём формат под твою задачу и обсудим стоимость в Telegram.</p>
-<a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20узнать%20про%20форматы%20и%20стоимость%20наставничества%20для%20поступления%20в%20Сколково%20и%20МФТИ.">Узнать условия в Telegram</a>
+<a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20узнать%20про%20форматы%20и%20стоимость%20наставничества%20для%20поступления%20в%20Сколково%20и%20МФТИ.">Узнать условия в Telegram<svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 </div></div></section>
 <section id="reviews" aria-labelledby="reviews-title" aria-roledescription="карусель">
 <div class="wrap split">
@@ -189,7 +188,7 @@ body:has(#review[open]){overflow:hidden}
 <blockquote>«Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов.»</blockquote>
 <button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
 <template><p>Спасибо Андрею за помощь в подготовке к конкурсу грантов! Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов. В дальнейшем эти навыки удалось применить не только в сколковских мероприятиях, но и в других ситуациях. Отдельно хочу отметить личные советы по поднятию настроя и уверенности в своих силах, вовлечённость и разбор твоих запросов, если они есть)</p></template></figure>
-<figure><figcaption>Миша <span>О личном плане и резюме (CV)</span></figcaption><blockquote>«Классно, что он в целом изучил меня, мою CV-шку и понял, какой план нужно составить именно для меня, чтоб именно у меня он сработал.»</blockquote><a href="https://t.me/chureya_channel/150" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram ↗</a></figure>
+<figure><figcaption>Миша <span>О личном плане и резюме (CV)</span></figcaption><blockquote>«Классно, что он в целом изучил меня, мою CV-шку и понял, какой план нужно составить именно для меня, чтоб именно у меня он сработал.»</blockquote><a href="https://t.me/chureya_channel/150" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></figure>
 <figure><figcaption>Матвей <span>О первых занятиях</span></figcaption>
 <blockquote>«Хоть у нас получилось провести всего три занятия, они были максимально насыщенными и продуктивными. Это мне помогло чувствовать себя гораздо увереннее.»</blockquote>
 <button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
@@ -199,8 +198,8 @@ body:has(#review[open]){overflow:hidden}
 
 Учитывая, что у меня не было опыта участия в подобных мероприятиях, последнее наше занятие буквально стало спасением.  Благодаря нему я пришел с четким пониманием того, что от меня требуется, и что надо делать. 
 
-В общем, ещё раз спасибо! Это был правда ценный и важный для меня опыт.</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram ↗</a></template></figure>
-<figure><figcaption>Соня <span>О кейс-чемпионате</span></figcaption><p class="story">На кейс-чемпионате у команды было три часа, чтобы решить задачу и подготовить защиту. Соня рассказывает, как Андрей помог ей заранее выбрать стратегию работы, чтобы успеть всё за это время и показать себя в команде.</p><a href="https://t.me/chureya_channel/151" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram ↗</a></figure>
+В общем, ещё раз спасибо! Это был правда ценный и важный для меня опыт.</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></template></figure>
+<figure><figcaption>Соня <span>О кейс-чемпионате</span></figcaption><p class="story">На кейс-чемпионате у команды было три часа, чтобы решить задачу и подготовить защиту. Соня рассказывает, как Андрей помог ей заранее выбрать стратегию работы, чтобы успеть всё за это время и показать себя в команде.</p><a href="https://t.me/chureya_channel/151" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></figure>
 <figure><figcaption>Александр <span>Об обратной связи</span></figcaption>
 <blockquote>«Очень ценную обратную связь дает, лично каждому человеку, такое не часто встретишь.»</blockquote>
 <button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
@@ -214,7 +213,7 @@ body:has(#review[open]){overflow:hidden}
 чтение и эссе - сам этап сильно зависит от твоего мышления, но ты показал как следует действовать, чтобы лучше соответствовать критериям, что важно
 
 решение кейса - узнать твоё виденье работы оказалось очень полезным для меня. ты подсветил много аспектов и фреймворков, которые потом пошли на самостоятельное изучение
-думаю, у меня получилось выйти из роли чувака, который просто накидывает идеи</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram ↗</a></template></figure>
+думаю, у меня получилось выйти из роли чувака, который просто накидывает идеи</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></template></figure>
 <figure><figcaption>Глеб <span>О выборе цели</span></figcaption>
 <blockquote>«Наставничество позволило мне стать лучшей версией себя. Я кардинально изменил свой взгляд на мир, увеличил амбиции и определился с тем, чего хочу от жизни.»</blockquote>
 <button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
@@ -234,12 +233,12 @@ body:has(#review[open]){overflow:hidden}
 <h2>Как выглядит конкурс грантов в&nbsp;2027&nbsp;году?</h2>
 <a class="student-video" href="https://vkvideo.ru/video-215922578_456239056" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="currentColor"/><path d="M20 15 34 24 20 33Z" fill="white"/></svg>
-<span>Что студенты рассказывают о&nbsp;конкурсе грантов<small>Смотреть в VK Видео ↗</small></span></a>
+<span>Что студенты рассказывают о&nbsp;конкурсе грантов<small>Смотреть в VK Видео <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></small></span></a>
 <div class="row"><div class="date">До 12 марта</div><div>Заполни анкету на сайте «Сколково». Дистанционное тестирование проходит с января по март.</div></div>
 <div class="row"><div class="date">25 марта</div><div>Дополнительное тестирование по физике для поступающих на совместную программу с МФТИ.</div></div>
 <div class="row"><div class="date">27 марта или 10 апреля</div><div>Очный отбор в кампусе «Сколково».</div></div>
 <div class="row"><div class="date">Апрель — май</div><div>Онлайн-интервью с экспертами.</div></div>
-<p>Организаторы могут изменить расписание. Перед подачей проверь <a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">даты и анкету на сайте «Сколково» ↗</a></p>
+<p>Организаторы могут изменить расписание. Перед подачей проверь <a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">даты и анкету на сайте «Сколково» <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></p>
 </div></section>
 <section id="contact"><div class="wrap">
 <div class="split"><h2>С чего начнём?</h2><div>Напиши, в каком ты классе, что уже сделал для поступления и какой вопрос сейчас самый сложный. Если пока есть только идея поступить, с неё и начнём.
@@ -259,7 +258,7 @@ body:has(#review[open]){overflow:hidden}
 </main>
 <footer><div class="wrap">
 <p id="note"><sup>1</sup> Наставничество — мой частный проект. Я веду его независимо от МФТИ и школы управления «Сколково».</p>
-<div class="bar"><a href="https://chureya.ru/">Андрей Чумаков ↗</a><a href="#top">Наверх ↑</a></div>
+<div class="bar"><a href="https://chureya.ru/">Андрей Чумаков <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="#top">Наверх <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a></div>
 <div class="legal-links" style="display:flex;flex-wrap:wrap;gap:12px 24px;margin:18px 0 0;padding-bottom:24px;font-size:15px;line-height:1.4"><a style="color:#205ca3;text-decoration:underline;text-underline-offset:3px" href="https://chureya.ru/legal.html">Сведения о владельце</a><a style="color:#205ca3;text-decoration:underline;text-underline-offset:3px" href="https://chureya.ru/privacy.html">Политика обработки персональных данных</a></div></div></footer>
 <dialog id="review" aria-labelledby="author">
 <header><h3 id="author"></h3><button type="button" autofocus aria-label="Закрыть отзыв">×</button></header>
