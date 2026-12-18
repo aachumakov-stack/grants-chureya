@@ -84,12 +84,38 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 .quotes figure{padding:clamp(24px,3vw,44px);border-radius:26px;background:white}
 .quotes figcaption{color:var(--blue);font-size:1em;margin:0 0 1.15em;align-items:baseline}
 .quotes figcaption span{color:#53617a;font-size:16px;font-weight:400}
-.quotes blockquote{font-size:clamp(20px,1.9vw,28px);line-height:1.32;letter-spacing:-.032em}
+.quotes blockquote,.quotes .story{margin:0;font-size:clamp(20px,1.9vw,28px);line-height:1.32;letter-spacing:-.032em}
 .quotes a{display:inline-block;margin-top:1.2em;font-size:16px}
 .quotes.active figure{grid-area:1/1}
 .quotes [aria-hidden=true]{visibility:hidden}
 @media(prefers-reduced-motion:no-preference){.quotes.active [aria-hidden=false]{animation:appear .24s ease-out}@keyframes appear{from{opacity:0;transform:translateY(5px)}}}
 @media(max-width:730px){#reviews .split{grid-template-columns:100%;gap:20px}.controls:not([hidden]){margin-top:16px;gap:13px}.controls button{width:44px;height:44px}.quotes figcaption{align-items:flex-start;flex-direction:column;gap:3px}.quotes figcaption span{font-size:14px}.quotes figure{padding:22px}}
+
+.eyebrow sup a{text-decoration:none;padding:0 3px}
+#note{margin-top:4rem;font-size:14px;color:#535d70;max-width:none}
+footer .bar{margin-top:1rem}
+footer .actions{gap:12px}
+footer .actions .btn{margin-top:0;font-size:18px;padding:0 25px;min-height:60px;gap:10px;background:#0078df;color:white;border:1.5px solid transparent;white-space:nowrap}
+footer .actions .btn:after{content:none}
+footer .actions .secondary{background:#eef1f7;color:var(--ink)}
+footer .actions .btn:hover{background:white;color:#0074cc;border-color:#0094ff;box-shadow:0 9px 25px #0094ff44;transform:translateY(-3px)}
+footer .actions .secondary:hover{background:#0094ff;color:white}
+.btn svg{height:1.15em;width:1.15em;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1190px){footer .actions .btn{font-size:16px;padding:0 14px;min-height:54px}}
+@media(min-width:731px) and (max-width:945px),(max-width:540px){footer .actions{display:grid;grid-template-columns:1fr}}
+.quotes .read{background:none;border:none;padding:9px 0;margin-top:12px;color:var(--blue);font:500 16px Golos,Arial,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.quotes .read:hover{color:#164c9d}
+#review{width:min(92%,660px);max-width:none;max-height:85dvh;border:0;border-radius:26px;padding:0;color:var(--ink)}
+#review[open]{display:flex;flex-direction:column}
+#review::backdrop{background:#11223d80}
+body:has(#review[open]){overflow:hidden}
+#review header,#review-body{padding:18px clamp(22px,4vw,36px)}
+#review header{color:var(--blue);border-bottom:1px solid var(--line)}
+#review-body{overflow:auto;overscroll-behavior:contain;padding-bottom:32px}
+#review p{white-space:pre-line}
+#review a{display:inline-block;margin-top:22px;font-size:16px}
+#review button{border:0;border-radius:50%;width:44px;height:44px;background:var(--tint);font-size:26px;cursor:pointer;color:var(--blue)}
+#review button:hover{background:var(--blue);color:white}
 </style>
 </head>
 <body id="top">
@@ -100,7 +126,7 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 </header>
 <main>
 <section class="hero wrap">
-<div><div class="eyebrow">Личное наставничество · 2027</div>
+<div><div class="eyebrow">Личное наставничество<sup><a href="#note" aria-label="О проекте">1</a></sup> · 2027</div>
 <h1>Подготовка к&nbsp;конкурсу <u>грантов<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14Q118 -3 296 7Q239 6 172 15" fill="none" stroke="#4492ff" stroke-width="4" stroke-linecap="round"/></svg></u> «Сколково» и&nbsp;МФТИ</h1>
 <p>Помогу выбрать, о&nbsp;чём рассказать в&nbsp;заявке, подготовиться к&nbsp;очному отбору и&nbsp;уверенно ответить на&nbsp;вопросы интервью.</p>
 <a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20обсудить%20подготовку%20к%20конкурсу%20грантов%202027.">Обсудить подготовку в Telegram</a>
@@ -146,12 +172,50 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 <output aria-live="polite" aria-atomic="true"></output>
 <button type="button" aria-label="Следующий отзыв">→</button>
 </div></div>
-<div class="quotes"><figure><figcaption>Галина <span>О подготовке к отбору</span></figcaption><blockquote>«Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов.»</blockquote></figure>
-<figure><figcaption>Миша <span>О личном плане и резюме (CV)</span></figcaption><blockquote>«Классно, что он в целом изучил меня, мою CV-шку и понял, какой план нужно составить именно для меня, чтоб именно у меня он сработал.»</blockquote><a href="https://t.me/chureya_channel/150" target="_blank" rel="noopener">Смотреть в Telegram ↗</a></figure>
-<figure><figcaption>Александр <span>Об обратной связи</span></figcaption><blockquote>«Очень ценную обратную связь дает, лично каждому человеку, такое не часто встретишь. Решение зайти в настав к нему было лучшим в этом году, при условии, что у меня уже был свой бизнес и большой опыт, я очень сильно вырос!»</blockquote></figure>
-<figure><figcaption>Соня <span>О решении кейсов</span></figcaption><blockquote>«Андрей подсказал, как выбрать наиболее эффективную стратегию, чтобы за эти три часа успеть. Это кажется, что много, да, по факту это вообще не так.»</blockquote><a href="https://t.me/chureya_channel/151" target="_blank" rel="noopener">Смотреть в Telegram ↗</a></figure>
-<figure><figcaption>Глеб <span>О выборе цели</span></figcaption><blockquote>«Наставничество позволило мне стать лучшей версией себя. Я кардинально изменил свой взгляд на мир, увеличил амбиции и определился с тем, чего хочу от жизни.»</blockquote></figure>
-<figure><figcaption>Тимофей <span>О группе</span></figcaption><blockquote>«По итогу этого наставничества я хочу сказать огромное спасибо Андрею за то, что это было естественно, по делу, с разными интересными встречами и даже играми.»</blockquote></figure></div>
+<div class="quotes"><figure><figcaption>Галина <span>О подготовке к отбору</span></figcaption>
+<blockquote>«Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов.»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>Спасибо Андрею за помощь в подготовке к конкурсу грантов! Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов. В дальнейшем эти навыки удалось применить не только в сколковских мероприятиях, но и в других ситуациях. Отдельно хочу отметить личные советы по поднятию настроя и уверенности в своих силах, вовлечённость и разбор твоих запросов, если они есть)</p></template></figure>
+<figure><figcaption>Миша <span>О личном плане и резюме (CV)</span></figcaption><blockquote>«Классно, что он в целом изучил меня, мою CV-шку и понял, какой план нужно составить именно для меня, чтоб именно у меня он сработал.»</blockquote><a href="https://t.me/chureya_channel/150" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram ↗</a></figure>
+<figure><figcaption>Матвей <span>О первых занятиях</span></figcaption>
+<blockquote>«Хоть у нас получилось провести всего три занятия, они были максимально насыщенными и продуктивными. Это мне помогло чувствовать себя гораздо увереннее.»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>Хочу искренне поблагодарить тебя за помощь в подготовке к конкурсу грантов и за поддержку на протяжении всего этого пути.
+
+Хоть у нас получилось провести всего три занятия, они были максимально насыщенными и продуктивными. Это мне помогло чувствовать себя гораздо увереннее.
+
+Учитывая, что у меня не было опыта участия в подобных мероприятиях, последнее наше занятие буквально стало спасением.  Благодаря нему я пришел с четким пониманием того, что от меня требуется, и что надо делать. 
+
+В общем, ещё раз спасибо! Это был правда ценный и важный для меня опыт.</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram ↗</a></template></figure>
+<figure><figcaption>Соня <span>О кейс-чемпионате</span></figcaption><p class="story">На кейс-чемпионате у команды было три часа, чтобы решить задачу и подготовить защиту. Соня рассказывает, как Андрей помог ей заранее выбрать стратегию работы, чтобы успеть всё за это время и показать себя в команде.</p><a href="https://t.me/chureya_channel/151" target="_blank" rel="noopener noreferrer">Смотреть кружочек в Telegram ↗</a></figure>
+<figure><figcaption>Александр <span>Об обратной связи</span></figcaption>
+<blockquote>«Очень ценную обратную связь дает, лично каждому человеку, такое не часто встретишь.»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>Андрей мега топ, если хотите выиграть грант, то только к нему! Очень ценную обратную связь дает, лично каждому человеку, такое не часто встретишь. Решение зайти в настав к нему было лучшим в этом году, при условии, что у меня уже был свой бизнес и большой опыт, я очень сильно вырос!</p></template></figure>
+<figure><figcaption>Даня <span>О собеседовании</span></figcaption>
+<blockquote>«Благодаря тебе я более четко понимал характер вопросов на собеседовании, что они направлены на понимание меня»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>Привет! Хочу сказать спасибо!
+Благодаря тебе я более четко понимал характер вопросов на собеседовании, что они направлены на понимание меня
+
+чтение и эссе - сам этап сильно зависит от твоего мышления, но ты показал как следует действовать, чтобы лучше соответствовать критериям, что важно
+
+решение кейса - узнать твоё виденье работы оказалось очень полезным для меня. ты подсветил много аспектов и фреймворков, которые потом пошли на самостоятельное изучение
+думаю, у меня получилось выйти из роли чувака, который просто накидывает идеи</p><a href="https://t.me/chureya_channel/125" target="_blank" rel="noopener noreferrer">Оригинал в Telegram ↗</a></template></figure>
+<figure><figcaption>Глеб <span>О выборе цели</span></figcaption>
+<blockquote>«Наставничество позволило мне стать лучшей версией себя. Я кардинально изменил свой взгляд на мир, увеличил амбиции и определился с тем, чего хочу от жизни.»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>К Андрею я пришёл осенью 2025 года исключительно с просьбой подготовить меня к конкурсу грантов. Тогда я не понимал, что эта подготовка — далеко не всё, что мне на самом деле было нужно.
+
+А нужно мне было то, чего я не замечал. Процесс подготовки к конкурсу оказался намного более многогранным, чем &quot;бот прототипов&quot;. Вместе с Андреем мы решали жизненные проблемы, искали мотивацию и смысл.
+
+Наставничество позволило мне стать лучшей версией себя. Я кардинально изменил свой взгляд на мир, увеличил амбиции и определился с тем, чего хочу от жизни.
+
+Если бы я вернулся в прошлое и я мог заново решить, стоит ли мне идти к Андрею, я бы без раздумий согласился</p></template></figure>
+<figure><figcaption>Тимофей <span>О группе</span></figcaption>
+<blockquote>«По итогу этого наставничества я хочу сказать огромное спасибо Андрею за то, что это было естественно, по делу, с разными интересными встречами и даже играми.»</blockquote>
+<button type="button" class="read" aria-haspopup="dialog" hidden>Читать полностью</button>
+<template><p>По итогу этого наставничества я хочу сказать огромное спасибо Андрею за то, что это было естественно, по делу, с разными интересными встречами и даже играми. Так же спасибо ребятам в группе за то, что я не чувствовал себя самым крутым и от этого хотелось делать ещё больше, хоть по началу принять это было трудновато). Одним словом - это было захватывающе.</p></template></figure></div>
 </div></section>
 <section id="dates"><div class="wrap">
 <h2>Конкурс грантов 2027</h2>
@@ -172,10 +236,33 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 </main>
 <footer><div class="wrap">
 <div class="split"><h2>С чего начнём?</h2><div>Напиши, в каком ты классе, что уже сделал для поступления и какой вопрос сейчас самый сложный. Если пока есть только идея поступить, с неё и начнём.
-<div class="actions"><a class="btn" href="https://t.me/chureya?text=Привет!%20Готовлюсь%20к%20конкурсу%20грантов%20Сколково%20и%20МФТИ.%20Мой%20вопрос%20—%20">Написать Андрею в Telegram</a><a href="mailto:aa_chumakov@mail.ru">На почту ↗</a></div></div></div>
-<div class="bar"><a href="https://chureya.ru/">Андрей Чумаков ↗</a><span>Частное наставничество · Независимый от МФТИ и «Сколково» проект</span><a href="#top">Наверх ↑</a></div>
+<div class="actions"><a class="btn" href="https://t.me/chureya?text=Привет!%20Готовлюсь%20к%20конкурсу%20грантов%20Сколково%20и%20МФТИ.%20Мой%20вопрос%20—%20">Написать в Telegram <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="mailto:aa_chumakov@mail.ru">Написать на почту <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></div></div>
+<p id="note"><sup>1</sup> Наставничество — мой частный проект. Я веду его независимо от МФТИ и школы управления «Сколково».</p>
+<div class="bar"><a href="https://chureya.ru/">Андрей Чумаков ↗</a><a href="#top">Наверх ↑</a></div>
 <div class="legal-links" style="display:flex;flex-wrap:wrap;gap:12px 24px;margin:18px 0 0;padding-bottom:24px;font-size:15px;line-height:1.4"><a style="color:#205ca3;text-decoration:underline;text-underline-offset:3px" href="https://chureya.ru/legal.html">Сведения о владельце</a><a style="color:#205ca3;text-decoration:underline;text-underline-offset:3px" href="https://chureya.ru/privacy.html">Политика обработки персональных данных</a></div></div></footer>
+<dialog id="review" aria-labelledby="author">
+<header><h3 id="author"></h3><button type="button" autofocus aria-label="Закрыть отзыв">×</button></header>
+<div id="review-body"></div></dialog>
 <script>
+const modal=document.querySelector('#review');
+document.querySelectorAll('.read').forEach(button=>{
+  button.hidden=false;
+  button.onclick=()=>{
+    const card=button.closest('figure');
+    modal.querySelector('h3').textContent=card.querySelector('figcaption').firstChild.textContent.trim();
+    const body=modal.querySelector('#review-body');
+    body.replaceChildren(card.querySelector('template').content.cloneNode(true));
+    modal.showModal();
+    body.scrollTop=0;
+  };
+});
+modal.querySelector('button').onclick=()=>modal.close();
+modal.onclick=e=>{
+  if(e.target===modal){
+    const r=modal.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close();
+  }
+};
 const controls=document.querySelector('.controls'), quotes=document.querySelector('.quotes');
 const slides=[...quotes.children];
 let current=0, start;
