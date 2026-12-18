@@ -35,7 +35,7 @@ a:hover{color:#164c9d}.btn{display:inline-flex;justify-content:center;gap:16px;f
 .btn:after{content:'↗';font:1.3em/.8 Arial}
 header .btn{background:white;border:1px solid #b9c7d9;color:var(--ink);padding:.8em 1.2em}
 section,footer{padding:clamp(62px,7vw,108px) 0}
-section:nth-child(even),footer{background:var(--tint)}
+section:nth-child(even){background:var(--tint)}
 .hero,.split,.row{display:grid;align-items:start;grid-template-columns:40% 54%;justify-content:space-between}
 .hero{grid-template-columns:56% 39%;align-items:center;padding-top:clamp(40px,5vw,84px)}
 h1,h2,h3,p,figure,blockquote{margin:0}
@@ -74,12 +74,28 @@ figure img{aspect-ratio:1.2;object-fit:cover;object-position:50% 20%;border-radi
 figcaption{display:flex;flex-wrap:wrap}.row{gap:10px}.stats{margin-top:2em}.stats div{display:grid;grid-template-columns:32% auto;align-items:center;gap:8px}strong{font-size:9vw;margin:0}
 h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padding:22px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+#reviews .split{grid-template-columns:34% 62%}
+.controls:not([hidden]){display:flex;align-items:center;gap:18px;margin-top:30px}
+.controls button{width:52px;height:52px;border-radius:50%;background:white;color:var(--blue);font:26px/1 Arial;border:1px solid var(--line);cursor:pointer}
+.controls button:is(:hover,:focus-visible){background:var(--blue);color:white}
+.controls output{font-size:17px;font-variant-numeric:tabular-nums}
+.quotes{display:grid;min-width:0;gap:18px;touch-action:pan-y pinch-zoom}
+.quotes figure{padding:clamp(24px,3vw,44px);border-radius:26px;background:white}
+.quotes figcaption{color:var(--blue);font-size:1em;margin:0 0 1.15em;align-items:baseline}
+.quotes figcaption span{color:#53617a;font-size:16px;font-weight:400}
+.quotes blockquote{font-size:clamp(20px,1.9vw,28px);line-height:1.32;letter-spacing:-.032em}
+.quotes a{display:inline-block;margin-top:1.2em;font-size:16px}
+.quotes.active figure{grid-area:1/1}
+.quotes [aria-hidden=true]{visibility:hidden}
+@media(prefers-reduced-motion:no-preference){.quotes.active [aria-hidden=false]{animation:appear .24s ease-out}@keyframes appear{from{opacity:0;transform:translateY(5px)}}}
+@media(max-width:730px){#reviews .split{grid-template-columns:100%;gap:20px}.controls:not([hidden]){margin-top:16px;gap:13px}.controls button{width:44px;height:44px}.quotes figcaption{align-items:flex-start;flex-direction:column;gap:3px}.quotes figcaption span{font-size:14px}.quotes figure{padding:22px}}
 </style>
 </head>
 <body id="top">
 <header class="wrap">
 <a class="brand" href="https://chureya.ru/"><img src="https://chureya.ru/star.svg" alt="" width="42" height="44"> Андрей Чумаков</a>
-<nav><a href="#mentor">Обо мне</a><a href="#plan">Подготовка</a><a href="#dates">Сроки</a><a href="#faq">Вопросы</a></nav>
+<nav><a href="#mentor">Обо мне</a><a href="#plan">Подготовка</a><a href="#reviews">Отзывы</a><a href="#dates">Сроки</a><a href="#faq">Вопросы</a></nav>
 <a class="btn" href="https://t.me/chureya">Написать</a>
 </header>
 <main>
@@ -122,6 +138,21 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 <p>Напиши, сколько времени осталось до отбора и что уже готово. Подберём формат под твою задачу и обсудим стоимость в Telegram.</p>
 <a class="btn" href="https://t.me/chureya?text=Привет!%20Хочу%20узнать%20про%20форматы%20и%20стоимость%20наставничества%20для%20поступления%20в%20Сколково%20и%20МФТИ.">Узнать условия в Telegram</a>
 </div></div></section>
+<section id="reviews" aria-labelledby="reviews-title" aria-roledescription="карусель">
+<div class="wrap split">
+<div><h2 id="reviews-title">Отзывы ребят</h2>
+<div class="controls" hidden>
+<button type="button" aria-label="Предыдущий отзыв">←</button>
+<output aria-live="polite" aria-atomic="true"></output>
+<button type="button" aria-label="Следующий отзыв">→</button>
+</div></div>
+<div class="quotes"><figure><figcaption>Галина <span>О подготовке к отбору</span></figcaption><blockquote>«Критично оценил CV и указал на то, как можно его улучшить, помог структурировать командную работу и показал методологии, дал советы по каждому из этапов – резюме, подготовка к тестированию, проявление на финальном дне конкурса грантов.»</blockquote></figure>
+<figure><figcaption>Миша <span>О личном плане</span></figcaption><blockquote>«Классно, что он в целом изучил меня, мою CV-шку и понял, какой план нужно составить именно для меня, чтоб именно у меня он сработал.»</blockquote><a href="https://t.me/chureya_channel/150" target="_blank" rel="noopener">Смотреть в Telegram ↗</a></figure>
+<figure><figcaption>Александр <span>Об обратной связи</span></figcaption><blockquote>«Очень ценную обратную связь дает, лично каждому человеку, такое не часто встретишь. Решение зайти в настав к нему было лучшим в этом году, при условии, что у меня уже был свой бизнес и большой опыт, я очень сильно вырос!»</blockquote></figure>
+<figure><figcaption>Соня <span>О решении кейсов</span></figcaption><blockquote>«Андрей подсказал, как выбрать наиболее эффективную стратегию, чтобы за эти три часа успеть. Это кажется, что много, да, по факту это вообще не так.»</blockquote><a href="https://t.me/chureya_channel/151" target="_blank" rel="noopener">Смотреть в Telegram ↗</a></figure>
+<figure><figcaption>Глеб <span>О выборе цели</span></figcaption><blockquote>«Наставничество позволило мне стать лучшей версией себя. Я кардинально изменил свой взгляд на мир, увеличил амбиции и определился с тем, чего хочу от жизни.»</blockquote></figure>
+<figure><figcaption>Тимофей <span>О группе</span></figcaption><blockquote>«По итогу этого наставничества я хочу сказать огромное спасибо Андрею за то, что это было естественно, по делу, с разными интересными встречами и даже играми.»</blockquote></figure></div>
+</div></section>
 <section id="dates"><div class="wrap">
 <h2>Конкурс грантов 2027</h2>
 <div class="row"><div class="date">До 12 марта</div><div>Заполни анкету на сайте «Сколково». Дистанционное тестирование проходит с января по март.</div></div>
@@ -144,4 +175,32 @@ h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padd
 <div class="actions"><a class="btn" href="https://t.me/chureya?text=Привет!%20Готовлюсь%20к%20конкурсу%20грантов%20Сколково%20и%20МФТИ.%20Мой%20вопрос%20—%20">Написать Андрею в Telegram</a><a href="mailto:aa_chumakov@mail.ru">На почту ↗</a></div></div></div>
 <div class="bar"><a href="https://chureya.ru/">Андрей Чумаков ↗</a><span>Частное наставничество · Независимый от МФТИ и «Сколково» проект</span><a href="#top">Наверх ↑</a></div>
 </div></footer>
+<script>
+const controls=document.querySelector('.controls'), quotes=document.querySelector('.quotes');
+const slides=[...quotes.children];
+let current=0, start;
+function showReview(step){
+  current=(current+step+slides.length)%slides.length;
+  slides.forEach((card,i)=>card.setAttribute('aria-hidden',String(i!==current)));
+  controls.querySelector('output').value=(current+1)+' / '+slides.length;
+}
+controls.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>showReview(i?1:-1));
+controls.onkeydown=e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    showReview(e.key==='ArrowLeft'?-1:1);
+  }
+};
+quotes.onpointerdown=e=>{if(e.pointerType==='touch'&&e.isPrimary) start=e};
+quotes.onpointercancel=()=>{start=null};
+quotes.onpointerup=e=>{
+  if(!start||start.pointerId!==e.pointerId)return;
+  const dx=e.clientX-start.clientX,dy=e.clientY-start.clientY;
+  start=null;
+  if(Math.abs(dx)>45&&Math.abs(dx)>1.5*Math.abs(dy))showReview(dx<0?1:-1);
+};
+showReview(0);
+quotes.classList.add('active');
+controls.hidden=false;
+</script>
 </body></html>
