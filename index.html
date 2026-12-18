@@ -65,8 +65,8 @@ summary:after{content:'+';color:var(--blue);line-height:1;flex:none;font-size:1.
 details[open] summary:after{content:'−'}
 summary:hover{color:var(--blue)}
 details p{max-width:65ch}
-.panel{padding:clamp(24px,3vw,48px);background:white;border-radius:26px}
-.panel blockquote+div{margin-top:1.5em;padding-top:1.5em;border-top:1px solid var(--line)}
+
+
 .split .btn,footer .actions{margin-top:1.6em}
 footer{padding-bottom:0}.bar{margin-top:4em;border-top:1px solid var(--line)}
 @media(max-width:950px){nav{display:none}.hero{grid-template-columns:55% 41%}figcaption{display:block;font-size:14px}figcaption span{display:block}}
@@ -76,7 +76,7 @@ h1{font-size:clamp(33px,9.4vw,55px)}h2{font-size:clamp(34px,8.7vw,48px)}
 .hero p{margin:1.4em 0}.eyebrow{font-size:14px;margin-bottom:14px}
 figure img{aspect-ratio:1.2;object-fit:cover;object-position:50% 20%;border-radius:22px}
 figcaption{display:flex;flex-wrap:wrap}.row{gap:10px}.stats{margin-top:2em}.stats div{display:grid;grid-template-columns:32% auto;align-items:center;gap:8px}strong{font-size:9vw;margin:0}
-h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}.panel{padding:22px}}
+h2+.row,h2+details{margin-top:28px}.btn{gap:10px}.bar{flex-wrap:wrap}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 #reviews .split{grid-template-columns:34% 62%}
@@ -120,6 +120,14 @@ body:has(#review[open]){overflow:hidden}
 #review a{display:inline-block;margin-top:22px;font-size:16px}
 #review button{border:0;border-radius:50%;width:44px;height:44px;background:var(--tint);font-size:26px;cursor:pointer;color:var(--blue)}
 #review button:hover{background:var(--blue);color:white}
+.plan-lead{max-width:65ch;margin:1.3em 0 2em}
+#dates h2{max-width:22ch}
+.student-video{display:flex;align-items:center;gap:clamp(14px,2vw,26px);background:var(--tint);padding:clamp(18px,2.4vw,36px);border-radius:24px;margin-top:1.6em;text-decoration:none}
+.student-video svg{flex:none}
+.student-video span{font-size:clamp(20px,2vw,30px);letter-spacing:-.04em;font-weight:500;line-height:1.2;color:var(--ink)}
+.student-video small{display:block;color:var(--blue);font-size:16px;letter-spacing:-.02em;margin-top:8px}
+.student-video:is(:hover,:focus-visible) small{text-decoration:underline}
+@media(max-width:540px){.student-video svg{width:38px;height:38px}}
 </style>
 </head>
 <body id="top">
@@ -144,22 +152,25 @@ body:has(#review[open]){overflow:hidden}
 <p><a href="https://chureya.ru/#about">Больше обо мне ↗</a></p></div></div>
 <div class="stats"><div><strong>8</strong>моих учеников поступили и&nbsp;получили грант на&nbsp;100% стоимости обучения</div><div><strong>3 года</strong>помогаю готовиться к&nbsp;поступлению на&nbsp;совместную программу</div><div><strong>2024</strong>стал первым лауреатом стипендии Германа Грефа на&nbsp;программе «Сколково» и&nbsp;МФТИ</div></div>
 </div></section>
-<section id="plan"><div class="wrap">
-<h2>Как будем готовиться</h2>
-<div class="row"><h3>01. Расставим приоритеты</h3><div>До встречи ты заполнишь короткую анкету. На созвоне обсудим твои проекты, олимпиады и планы на ЕГЭ. В одном календаре соберём сроки конкурса, пробники и другие вузы. Решим, что стоит сделать уже на этой неделе, а что можно отложить.</div></div>
-<div class="row"><h3>02. Соберём заявку</h3><div>Выберем несколько историй, которые лучше всего показывают, как ты думаешь и действуешь. Ты напишешь черновик резюме и мотивационного письма. Я отмечу, где не хватает конкретики и какие вопросы стоит себе задать.</div></div>
-<div class="row"><h3>03. Потренируемся в команде</h3><div>На групповой встрече попробуем решить кейс за ограниченное время. Разберём, как договориться о ролях, дать слово другим и успеть защитить общее решение, даже если в начале у всех были разные идеи.</div></div>
-<div class="row"><h3>04. Проведём пробное интервью</h3><div>Я задам вопросы о твоих решениях, ошибках и выборе программы. После первой попытки разберём ответы. Самые сложные вопросы пройдём ещё раз, чтобы ты мог отвечать своими словами.</div></div>
-</div></section>
-<section><div class="wrap split">
-<div><h2>Что написать о&nbsp;себе в&nbsp;заявке?</h2>
-<p>Представь, что вы с друзьями сделали школьный проект. Ты пишешь «Я руководил командой». А что именно ты сделал?</p>
-<p>Я бы спросил, где вы застряли, что предложил именно ты и как вы поняли, что это сработало.</p></div>
-<div class="panel"><div class="eyebrow">Учебный пример · первая версия</div>
-<blockquote>«Организовал школьный турнир по&nbsp;физике».</blockquote>
-<div class="eyebrow">После разбора</div>
-<blockquote>«За неделю до турнира у нас было всего две команды. Я поговорил с ребятами и узнал, что многие хотят участвовать, но им не с кем. Добавил одиночную регистрацию и собрал ещё три команды».</blockquote>
+<section id="selection"><div class="wrap split">
+<h2>Что оценивают на&nbsp;конкурсе грантов?</h2>
+<div>
+<p>По резюме видно, чего ты уже добился. На конкурсе твой потенциал раскрывается в&nbsp;том, как ты действуешь в&nbsp;незнакомой ситуации.</p>
+<p>Представь, что ты впервые видишь ребят в&nbsp;своей команде. Вы уже час решаете кейс, и&nbsp;вдруг выяснилось, что ваша идея не&nbsp;сработает. Что ты сделаешь?</p>
+<p>Здесь и&nbsp;проявляется смекалка. Кто-то заметит в&nbsp;данных важную деталь, кто-то предложит неожиданный ход. А&nbsp;ты, может быть, поможешь двум спорящим ребятам услышать друг друга и&nbsp;договориться, как проверить обе идеи. Для меня это тоже лидерство.</p>
+<p>А чтобы разобраться с&nbsp;мотивацией, я спрашиваю, зачем тебе именно эта программа. Что тебе интересно настолько, что ты уже разбираешься в&nbsp;этом сам? Чему хочешь научиться и&nbsp;где это пригодится?</p>
+<p><a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">Критерии отбора на сайте «Сколково» ↗</a></p>
 </div></div></section>
+<section id="plan"><div class="wrap">
+<h2>Что тебя ждёт на&nbsp;наставничестве?</h2>
+<p class="plan-lead">Начнём с&nbsp;твоих целей. Мне важно, чтобы к&nbsp;концу нашей работы ты понимал, куда хочешь двигаться после школы, умел планировать своё время и&nbsp;мог разобраться в&nbsp;задаче, которую видишь впервые.</p>
+<div class="row"><h3>01. Составим личную стратегию</h3><div>Обсудим твои интересы, проекты и планы на поступление. Сравним программы, посмотрим, что у тебя уже получается и чего пока не хватает для отбора. Решим, куда стоит вложить силы, а от чего можно отказаться.</div></div>
+<div class="row"><h3>02. Найдём твой ритм работы</h3><div>Соберём в одном календаре ЕГЭ, олимпиады и сроки подачи заявок. Подберём удобный тебе способ вести дела. Через неделю проверим, на что хватило времени и сил, и скорректируем нагрузку.</div></div>
+<div class="row"><h3>03. Соберём заявку</h3><div>Выберем истории, в которых виден именно твой вклад. Разберём резюме и мотивационное письмо. Потренируемся коротко рассказывать, какую задачу ты решал, почему поступил именно так и что из этого вышло.</div></div>
+<div class="row"><h3>04. Научимся аргументировать</h3><div>Определим, какие навыки тебе стоит развить, и подберём упражнения. Например, на дебатах научимся обосновывать свою позицию и отвечать на возражения. Составим список книг и статей, в том числе на английском, и обсудим, какие идеи можно применить в твоих проектах.</div></div>
+<div class="row"><h3>05. Научимся решать кейсы</h3><div>Разберём, как из условия кейса выделить проблему, предложить несколько решений и проверить их на данных. Попробуем решить кейс в команде на время и защитить результат. После разбора ты составишь свой план действий с заметками для следующей попытки.</div></div>
+<div class="row"><h3>06. Проведём пробное интервью</h3><div>Я задам вопросы о выборе программы, твоих решениях и ошибках. Вместе разберём, где ответ получился убедительным, а где за общими словами потерялась важная история. Сложные вопросы пройдём ещё раз.</div></div>
+</div></section>
 <section><div class="wrap split"><h2>Как устроено наставничество</h2><div>
 <h3>На встречах</h3>
 <p>Один на один разбираем твою заявку и репетируем интервью. На групповых занятиях тренируемся договариваться с другими участниками и защищать решение команды.</p>
@@ -222,12 +233,15 @@ body:has(#review[open]){overflow:hidden}
 <template><p>По итогу этого наставничества я хочу сказать огромное спасибо Андрею за то, что это было естественно, по делу, с разными интересными встречами и даже играми. Так же спасибо ребятам в группе за то, что я не чувствовал себя самым крутым и от этого хотелось делать ещё больше, хоть по началу принять это было трудновато). Одним словом - это было захватывающе.</p></template></figure></div>
 </div></section>
 <section id="dates"><div class="wrap">
-<h2>Конкурс грантов 2027</h2>
+<h2>Как выглядит конкурс грантов в&nbsp;2027&nbsp;году?</h2>
 <div class="row"><div class="date">До 12 марта</div><div>Заполни анкету на сайте «Сколково». Дистанционное тестирование проходит с января по март.</div></div>
 <div class="row"><div class="date">25 марта</div><div>Дополнительное тестирование по физике для поступающих на совместную программу с МФТИ.</div></div>
-<div class="row"><div class="date">27 марта или 10 апреля</div><div>Очный отбор в кампусе «Сколково». Заранее оставь время на дорогу.</div></div>
+<div class="row"><div class="date">27 марта или 10 апреля</div><div>Очный отбор в кампусе «Сколково».</div></div>
 <div class="row"><div class="date">Апрель — май</div><div>Онлайн-интервью с экспертами.</div></div>
 <p>Организаторы могут изменить расписание. Перед подачей проверь <a href="https://www.skolkovo.ru/events/konkurs-grantov-na-obuchenie-v-biznes-bakalavriate-skolkovo/">даты и анкету на сайте «Сколково» ↗</a></p>
+<a class="student-video" href="https://vkvideo.ru/video-215922578_456239056" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="currentColor"/><path d="M20 15 34 24 20 33Z" fill="white"/></svg>
+<span>Что студенты рассказывают о&nbsp;конкурсе грантов<small>Смотреть в VK Видео ↗</small></span></a>
 </div></section>
 <section id="faq"><div class="wrap">
 <h2>Вопросы о поступлении</h2>
